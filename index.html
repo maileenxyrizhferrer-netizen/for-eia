@@ -1,30 +1,168 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#21152c"><title>for eia ♡</title>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#30213f">
+<title>A little piece of my heart — for Eia</title>
 <style>
-:root{--paper:#f7efdf;--ink:#49394d}*{box-sizing:border-box}body{margin:0;min-height:100vh;color:#f7effb;background:radial-gradient(ellipse at 12% 15%,#76558b66,transparent 32%),radial-gradient(ellipse at 90% 82%,#60417666,transparent 35%),linear-gradient(140deg,#1b1225,#30203d 55%,#1b1225);font-family:Georgia,serif;overflow-x:hidden}
-#floaties{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}.floaty{position:absolute;bottom:-50px;color:#e4c9f2;opacity:0;animation:up linear infinite;text-shadow:0 0 12px #e6d3f4}@keyframes up{0%{transform:translateY(0) rotate(0);opacity:0}12%{opacity:.55}85%{opacity:.35}100%{transform:translateY(-115vh) rotate(260deg);opacity:0}}
-.wrap{position:relative;z-index:1;width:min(820px,94vw);margin:auto;padding:27px 0 35px}header{text-align:center;margin:8px 0 18px}.kicker{font:10px Arial;letter-spacing:.25em;text-transform:uppercase;color:#d9c5e8}h1{font-weight:normal;font-size:clamp(37px,8vw,61px);margin:10px 0 4px;letter-spacing:-.04em}.subtitle{font-style:italic;color:#d9c8e5;font-size:15px}.doodle{color:#d7bce8;letter-spacing:9px;margin:13px 0}
-.music{max-width:590px;margin:0 auto 17px;padding:11px 14px;border:1px dashed #c8a8db88;border-radius:13px;background:#ffffff09;display:grid;grid-template-columns:1fr auto;gap:9px;align-items:center}.music b{font-weight:normal;font-size:14px}.music small{display:block;color:#d4c1e1;font:11px Arial;margin-top:4px}button{font:12px Arial;letter-spacing:.04em;color:#fff;background:#ffffff12;border:1px solid #d6bce488;border-radius:22px;padding:10px 14px;cursor:pointer}button:hover{background:#ffffff25}.spotify{grid-column:1/-1;border-radius:10px;overflow:hidden;height:80px}.spotify iframe{width:100%;height:80px;border:0}
-.bookarea{perspective:1700px;max-width:690px;margin:auto}.book{position:relative;background:var(--paper);color:var(--ink);min-height:520px;border-radius:5px 13px 13px 5px;box-shadow:0 22px 65px #08040e99,inset 9px 0 0 #e5d7c6;overflow:hidden}.book:before{content:"";position:absolute;left:29px;top:0;bottom:0;width:1px;background:#d4b7c3;z-index:3}.book:after{content:"";position:absolute;inset:11px;border:1px solid #b89ab44a;border-radius:3px;pointer-events:none;z-index:3}
-.page{position:relative;min-height:520px;padding:clamp(28px,5vw,48px) clamp(27px,7vw,60px) 45px 53px;display:none;background:repeating-linear-gradient(to bottom,transparent 0,transparent 31px,#9c83a018 32px)}.page.active{display:block;animation:open .42s ease both}@keyframes open{from{opacity:.5;transform:rotateY(-9deg)}to{opacity:1;transform:rotateY(0)}}.pagehead{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #cdb9c9;padding-bottom:11px;color:#947b91;font:9px Arial;letter-spacing:.13em;text-transform:uppercase}.page h2{font-size:clamp(25px,5vw,36px);font-weight:normal;color:#795b80;margin:24px 0 14px}.page p{font-size:clamp(15px,2.1vw,16.5px);line-height:1.85;margin:0 0 14px}.page .hello{font-style:italic;color:#795b80;font-size:22px}.margin-note{font:italic 12px cursive;color:#987c9a;transform:rotate(-4deg);margin:8px 0;text-align:right}.tape{position:absolute;top:4px;left:43%;width:82px;height:22px;background:#cbb0d2a8;transform:rotate(-4deg);z-index:4;opacity:.65}.sticker{position:absolute;right:28px;bottom:19px;color:#9875a5;font-size:23px;opacity:.72}
-.nav{display:flex;justify-content:center;align-items:center;gap:13px;margin:16px auto 0}button:disabled{opacity:.3;cursor:default}#count{font:11px Arial;letter-spacing:.1em;color:#e0d0ed;min-width:68px;text-align:center}.hint{text-align:center;color:#d3c1df;font:11px Arial;margin:10px 0}footer{text-align:center;color:#d5c3e2;font:italic 13px Georgia;margin:18px 0}
-@media(max-width:560px){.wrap{padding-top:20px}.book,.page{min-height:620px}.page{padding:27px 23px 43px 43px}.page p{line-height:1.78}.music{margin-bottom:13px}}@media(prefers-reduced-motion:reduce){.floaty{display:none}*,*:before,*:after{animation-duration:.01ms!important}}
-</style></head><body><div id="floaties" aria-hidden="true"></div><main class="wrap">
-<header><div class="kicker">a little something i made for you</div><h1>for eia ♡</h1><div class="subtitle">a few things i wanted you to know</div><div class="doodle">✧ ｡ﾟ☾ ﾟ｡ ✧</div></header>
-<section class="music"><div><b>♫ a song to keep you company</b><small>“Matilda” — Harry Styles</small></div><button id="musicButton">open song ↗</button><div class="spotify" id="spotify" hidden><iframe title="Matilda by Harry Styles on Spotify" src="https://open.spotify.com/embed/track/6uvh0In7u1Xn4HgxOfAn8O?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></div></section>
-<div class="bookarea"><section class="book" id="book" aria-label="A letter for Eia"><div class="tape"></div>
-<article class="page active"><div class="pagehead"><span>little diary entry</span><span>01 / 06</span></div><p class="hello">elloo, eia!!</p><p>first, I just want to say na I really, really love you from the bottom of my heart and from the moon and back, more than you'll ever know. we may not always be together, and we may not talk as often as we used to, but you'll always be one of my most memorable friends. you mean so much to me, more than I could ever put into words.</p><p>I feel so miserable whenever hindi tayo nagpapansinan or whenever I see you with aycees and the others. there are so many times na gusto kitang lapitan, kausapin, and interact with yah, but I always end up holding myself back kasi natatakot ako. I don't know, maybe it's because I feel like things aren't the same anymore, and I'm scared na baka hindi na ako welcome the way I used to be.</p><div class="margin-note">i hope you know this ♡</div><span class="sticker">✿</span></article>
-<article class="page"><div class="pagehead"><span>the things i notice</span><span>02 / 06</span></div><p>I know na may crack na sa relationship ko with aycees because of something I did, and honestly, I still don't fully understand what happened or where things started going wrong. kahit hindi niyo sabihin, I'm not that manhid naman to not notice the changes. I can feel it, I can see it, and I've noticed how things have slowly become more distant between us. I don't want to assume anything, nor do I want to make it seem like I'm blaming anyone, but I would be lying if I said na hindi siya nakakalungkot.</p><p>but despite everything, I genuinely hope na whatever happened between us or whatever changes there may be won't affect the connection we have. I hope we don't let misunderstandings, awkwardness, or circumstances get in the way of a friendship that means so much to me. I don't want to lose the bond we have just because things became a little complicated.</p><span class="sticker">☾</span></article>
-<article class="page"><div class="pagehead"><span>just being honest</span><span>03 / 06</span></div><p>I also want you to know na you don't have to feel obligated to reciprocate everything I'm saying. I just want you to know how much I appreciate you and how grateful I am to have met someone like you. I'll always cherish the memories, the little moments, the random interactions, and even the simplest conversations we've shared. those things may seem ordinary to you, but they genuinely mean a lot to me.</p><p>and I also want to be honest about something. hindi man tayo same ng humor, and hindi rin kita laging nasasabayan sa mga trip mo, but I hope you never take that as me not wanting to be around you or not enjoying your company. I promise I'm being genuine and honest with you, hindi ako nagpapanggap just for the sake of getting along.</p><span class="sticker">♡</span></article>
-<article class="page"><div class="pagehead"><span>room to grow</span><span>04 / 06</span></div><p>if ever you find me maarte, too serious, or something along those lines, it's okay. I just believe na it's better to be honest about who I am with my friends rather than pretend to be someone I'm not just to fit in. I hope you can also be comfortable being yourself around me.</p><p>and if ever may nagagawa ako na too much na pala or may attitudes akong hindi ko napapansin, please don't hesitate to correct me. I'd genuinely appreciate it because I want to understand where I'm lacking, maayos ko kung ano man yung kailangan kong ayusin, and improve myself for the better. I know I still have a lot to learn, and I'm always willing to grow, especially when it comes to the way I treat and value the people around me. I hope we can always be honest with each other without feeling like we have to walk on eggshells.</p><span class="sticker">✧</span></article>
-<article class="page"><div class="pagehead"><span>still here</span><span>05 / 06</span></div><p>if ever I've made you feel like I've been distant or if there were moments na I didn't make you feel appreciated enough, I'm sorry. it's never because I stopped caring. sometimes I just don't know how to approach things anymore, especially when I'm unsure of where I stand with people.</p><p>I hope you know na I'm still here, and I still want to be part of your life, even in the simplest ways. I don't expect everything to go back to how it used to be overnight, but I hope we can still find our way back to that comfort we once had. I miss being able to approach you without overthinking, laugh with you without feeling awkward, and just exist around you without worrying if things have changed.</p><span class="sticker">❀</span></article>
-<article class="page"><div class="pagehead"><span>one last thing</span><span>06 / 06</span></div><p>and please know that no matter what happens, you'll always be one of my friends, and I'll always support and love you in all your decisions. whatever path you choose to take, whatever changes come your way, I'll always wish the best for you. I'll always be rooting for you, even from afar, and I hope you never doubt that. you deserve all the happiness and good things life has to offer, and I'll always be happy to see you grow, achieve your dreams, and become the person you want to be.</p><p>please don't ever think na your presence in my life is something I take for granted because it isn't. you are someone I'd genuinely hate to become strangers with, and I hope that no matter how much things change or how far life takes us, we'll always have a little place in each other's lives.</p><p>I love you so much, eia!! and I hope you never forget how special you are to me. here's to hoping that things get better, that we get past whatever distance there is, and that we never lose the connection we've built. &lt;33</p><p class="hello" style="margin-top:18px">always rooting for you ♡</p><span class="sticker">♡</span></article>
-</section></div>
-<div class="nav"><button id="prev" disabled>← back</button><span id="count">01 / 06</span><button id="next">next page →</button></div><p class="hint">tap next or swipe the pages ⋆</p><footer>not fancy, just something from me to you.</footer></main>
+:root{--ink:#493a50;--plum:#51365f;--lav:#b99acb;--paper:#fffaf0;--line:#e9dce9}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 15% 15%,#6c527c 0,transparent 38%),radial-gradient(ellipse at 85% 80%,#775d85 0,transparent 34%),linear-gradient(135deg,#21172c,#392747 55%,#241a31);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.17;background-image:radial-gradient(#fff 0.6px,transparent .8px);background-size:19px 19px}
+.floaties{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.floaty{position:absolute;bottom:-50px;color:#eadcf3;opacity:0;animation:drift linear infinite;text-shadow:0 0 12px #e4c9f4}
+@keyframes drift{0%{transform:translateY(0) rotate(0deg);opacity:0}12%{opacity:.65}85%{opacity:.5}100%{transform:translateY(-115vh) rotate(35deg);opacity:0}}
+main{position:relative;z-index:1;width:min(100%,820px);margin:auto;padding:34px 18px 55px;text-align:center}
+.kicker{color:#e7d8ef;letter-spacing:.23em;text-transform:uppercase;font:11px Arial,sans-serif}
+h1{color:#fff8ff;font-weight:normal;font-size:clamp(29px,6vw,47px);margin:12px 0 7px}
+.subtitle{color:#d9c8e2;font-style:italic;margin:0 0 25px}
+.book-wrap{perspective:1800px;margin:0 auto;width:min(100%,650px);min-height:475px}
+.book{position:relative;width:100%;height:475px;transform-style:preserve-3d;filter:drop-shadow(0 22px 24px #100b18a8)}
+.page{position:absolute;inset:0;background:var(--paper);border-radius:5px 17px 17px 5px;padding:clamp(23px,5vw,46px);text-align:left;overflow:auto;box-shadow:inset 13px 0 18px -18px #5e4862,inset 0 0 0 1px #e6d8c9}
+.page:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.45;background:repeating-linear-gradient(to bottom,transparent 0,transparent 30px,#d9c8d9 31px,#d9c8d9 32px);background-position:0 18px}
+.page>*{position:relative}
+.page.cover{background:linear-gradient(135deg,#f8edfb,#fffaf0 55%,#f0e2f3);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border-left:8px solid #80618e}
+.cover .stamp{font-size:34px;color:#9b78a8;margin-bottom:12px}
+.cover h2{font-size:clamp(32px,7vw,54px);font-weight:normal;color:#61466c;margin:5px 0}
+.cover p{font-style:italic;color:#8b7191}
+.page h3{font-size:25px;font-weight:normal;color:#73577e;margin:0 0 18px}
+.page p{font-size:clamp(15px,2.3vw,17px);line-height:1.85;margin:0 0 13px;white-space:normal}
+.page .smallnote{font:11px Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:#a28ba5;margin-bottom:16px}
+.page .folio{position:absolute;bottom:15px;right:25px;color:#a58ca6;font:12px Arial,sans-serif}
+.page.turning{transform-origin:left center;animation:turn .72s cubic-bezier(.2,.72,.2,1) forwards;z-index:5}
+.page.turning.back{transform-origin:right center;animation:turnBack .72s cubic-bezier(.2,.72,.2,1) forwards}
+@keyframes turn{0%{transform:rotateY(0);opacity:1}100%{transform:rotateY(-180deg);opacity:.12}}
+@keyframes turnBack{0%{transform:rotateY(0);opacity:1}100%{transform:rotateY(180deg);opacity:.12}}
+.controls{display:flex;align-items:center;justify-content:center;gap:16px;margin:22px 0 10px;color:#eee1f2;font:13px Arial,sans-serif}
+button{border:1px solid #cdb5d6;background:#f5eaf7;color:#553c61;border-radius:30px;padding:11px 19px;font:13px Arial,sans-serif;cursor:pointer;transition:.2s}
+button:hover{background:white;transform:translateY(-2px)}
+button:disabled{opacity:.35;cursor:default;transform:none}
+#count{min-width:76px;letter-spacing:.08em}
+.hint{font:11px Arial,sans-serif;color:#cdbbd7;letter-spacing:.08em;margin:8px 0 27px}
+.music{width:min(100%,480px);margin:0 auto;background:#f6edf8dd;border:1px solid #d7c3df;border-radius:15px;padding:15px;color:#5b4565;text-align:left}
+.music-head{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.disc{width:39px;height:39px;border-radius:50%;background:radial-gradient(circle,#f8eefa 0 12%,#8e6b9b 13% 22%,#3c2b48 23% 100%);box-shadow:0 0 0 4px #dfcfe5;flex:none}
+.music strong{display:block;font-size:15px;font-weight:normal}
+.music small{font:11px Arial,sans-serif;color:#8b7591}
+.music iframe{width:100%;height:80px;border:0;border-radius:10px}
+.footer{margin-top:23px;color:#d6c4df;font-style:italic;font-size:13px}
+@media(max-width:520px){main{padding:26px 12px 40px}.book-wrap{min-height:535px}.book{height:535px}.page{padding:26px 23px 38px}.page p{line-height:1.72}.controls{gap:9px}button{padding:10px 14px}}
+@media(prefers-reduced-motion:reduce){.floaty{animation:none;display:none}.page.turning{animation-duration:.01ms}}
+</style>
+</head>
+<body>
+<div class="floaties" aria-hidden="true" id="floaties"></div>
+<main>
+  <div class="kicker">a little something, kept between pages</div>
+  <h1>For Eia ♡</h1>
+  <p class="subtitle">a little piece of my heart, in diary form</p>
+
+  <div class="book-wrap">
+    <div class="book" id="book" aria-live="polite">
+      <article class="page cover" id="page0">
+        <div class="stamp">✿ ✧</div>
+        <div class="smallnote">a note for you</div>
+        <h2>Dear Eia,</h2>
+        <p style="max-width:330px">Some things are easier to say when they're written down.</p>
+        <p style="font-size:13px">turn the page whenever you're ready</p>
+        <div class="folio">♡</div>
+      </article>
+      <article class="page" id="page1" hidden>
+        <div class="smallnote">page one · what I want you to know</div>
+        <h3>A little honesty</h3>
+        <p>elloo, eia!! first, I just want to say na I really, really love you from the bottom of my heart and from the moon and back, more than you'll ever know. we may not always be together, and we may not talk as often as we used to, but you'll always be one of my most memorable friends. you mean so much to me, more than I could ever put into words.</p>
+        <p>I feel so miserable whenever hindi tayo nagpapansinan or whenever I see you with aycees and the others. there are so many times na gusto kitang lapitan, kausapin, and interact with yah, but I always end up holding myself back kasi natatakot ako. I don't know, maybe it's because I feel like things aren't the same anymore, and I'm scared na baka hindi na ako welcome the way I used to be.</p>
+        <div class="folio">01</div>
+      </article>
+      <article class="page" id="page2" hidden>
+        <div class="smallnote">page two · the things I notice</div>
+        <h3>Even when things change</h3>
+        <p>I know na may crack na sa relationship ko with aycees because of something I did, and honestly, I still don't fully understand what happened or where things started going wrong. kahit hindi niyo sabihin, I'm not that manhid naman to not notice the changes. I can feel it, I can see it, and I've noticed how things have slowly become more distant between us. I don't want to assume anything, nor do I want to make it seem like I'm blaming anyone, but I would be lying if I said na hindi siya nakakalungkot.</p>
+        <p>but despite everything, I genuinely hope na whatever happened between us or whatever changes there may be won't affect the connection we have. I hope we don't let misunderstandings, awkwardness, or circumstances get in the way of a friendship that means so much to me. I don't want to lose the bond we have just because things became a little complicated.</p>
+        <div class="folio">02</div>
+      </article>
+      <article class="page" id="page3" hidden>
+        <div class="smallnote">page three · no pretending</div>
+        <h3>Just being me</h3>
+        <p>I also want you to know na you don't have to feel obligated to reciprocate everything I'm saying. I just want you to know how much I appreciate you and how grateful I am to have met someone like you. I'll always cherish the memories, the little moments, the random interactions, and even the simplest conversations we've shared. those things may seem ordinary to you, but they genuinely mean a lot to me.</p>
+        <p>and I also want to be honest about something. hindi man tayo same ng humor, and hindi rin kita laging nasasabayan sa mga trip mo, but I hope you never take that as me not wanting to be around you or not enjoying your company. I promise I'm being genuine and honest with you, hindi ako nagpapanggap just for the sake of getting along. if ever you find me maarte, too serious, or something along those lines, it's okay. I just believe na it's better to be honest about who I am with my friends rather than pretend to be someone I'm not just to fit in. I hope you can also be comfortable being yourself around me.</p>
+        <div class="folio">03</div>
+      </article>
+      <article class="page" id="page4" hidden>
+        <div class="smallnote">page four · growing, too</div>
+        <h3>Room to understand</h3>
+        <p>and if ever may nagagawa ako na too much na pala or may attitudes akong hindi ko napapansin, please don't hesitate to correct me. I'd genuinely appreciate it because I want to understand where I'm lacking, maayos ko kung ano man yung kailangan kong ayusin, and improve myself for the better. I know I still have a lot to learn, and I'm always willing to grow, especially when it comes to the way I treat and value the people around me. I hope we can always be honest with each other without feeling like we have to walk on eggshells.</p>
+        <p>if ever I've made you feel like I've been distant or if there were moments na I didn't make you feel appreciated enough, I'm sorry. it's never because I stopped caring. sometimes I just don't know how to approach things anymore, especially when I'm unsure of where I stand with people.</p>
+        <div class="folio">04</div>
+      </article>
+      <article class="page" id="page5" hidden>
+        <div class="smallnote">page five · still here</div>
+        <h3>What I hope for</h3>
+        <p>I hope you know na I'm still here, and I still want to be part of your life, even in the simplest ways. I don't expect everything to go back to how it used to be overnight, but I hope we can still find our way back to that comfort we once had. I miss being able to approach you without overthinking, laugh with you without feeling awkward, and just exist around you without worrying if things have changed.</p>
+        <p>and please know that no matter what happens, you'll always be one of my friends, and I'll always support and love you in all your decisions. whatever path you choose to take, whatever changes come your way, I'll always wish the best for you. I'll always be rooting for you, even from afar, and I hope you never doubt that. you deserve all the happiness and good things life has to offer, and I'll always be happy to see you grow, achieve your dreams, and become the person you want to be.</p>
+        <div class="folio">05</div>
+      </article>
+      <article class="page" id="page6" hidden>
+        <div class="smallnote">the last page · but not the last word</div>
+        <h3>With lots of love ♡</h3>
+        <p>please don't ever think na your presence in my life is something I take for granted because it isn't. you are someone I'd genuinely hate to become strangers with, and I hope that no matter how much things change or how far life takes us, we'll always have a little place in each other's lives.</p>
+        <p>I love you so much, eia!! and I hope you never forget how special you are to me. here's to hoping that things get better, that we get past whatever distance there is, and that we never lose the connection we've built. &lt;33</p>
+        <p style="text-align:center;color:#9878a4;font-size:23px;margin-top:20px">✿  ♡  ✧</p>
+        <div class="folio">06</div>
+      </article>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button id="prev" type="button" disabled>← previous</button>
+    <span id="count">cover · 0/6</span>
+    <button id="next" type="button">turn page →</button>
+  </div>
+  <div class="hint">you can tap the buttons or swipe across the pages</div>
+
+  <section class="music">
+    <div class="music-head">
+      <div class="disc" aria-hidden="true"></div>
+      <div><strong>Matilda — Harry Styles</strong><small>the actual track · via Spotify</small></div>
+    </div>
+    <iframe title="Matilda by Harry Styles on Spotify" src="https://open.spotify.com/embed/track/6uvh0In7u1Xn4HgxOfAn8O?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    <div style="font:11px Arial,sans-serif;margin-top:7px;color:#826d89">Press play in the Spotify player above. Playback may ask you to open or sign in to Spotify.</div>
+  </section>
+  <p class="footer">not fancy, just something from me to you. ♡</p>
+</main>
 <script>
-const pages=[...document.querySelectorAll('.page')];let current=0;const count=document.getElementById('count'),prev=document.getElementById('prev'),next=document.getElementById('next');
-function showPage(n){if(n<0||n>=pages.length||n===current)return;pages[current].classList.remove('active');current=n;pages[current].classList.add('active');count.textContent=String(current+1).padStart(2,'0')+' / '+String(pages.length).padStart(2,'0');prev.disabled=current===0;next.disabled=current===pages.length-1;document.getElementById('book').scrollIntoView({behavior:'smooth',block:'nearest'});}
-prev.addEventListener('click',()=>showPage(current-1));next.addEventListener('click',()=>showPage(current+1));let sx=0;const book=document.getElementById('book');book.addEventListener('touchstart',e=>sx=e.changedTouches[0].screenX,{passive:true});book.addEventListener('touchend',e=>{let dx=e.changedTouches[0].screenX-sx;if(Math.abs(dx)>55)showPage(current+(dx<0?1:-1));},{passive:true});
-document.getElementById('musicButton').addEventListener('click',()=>{let p=document.getElementById('spotify');p.hidden=!p.hidden;document.getElementById('musicButton').textContent=p.hidden?'open song ↗':'hide song ↑';});
-const symbols=['✧','♡','✿','·','☾','❀'];for(let i=0;i<19;i++){let e=document.createElement('span');e.className='floaty';e.textContent=symbols[i%symbols.length];e.style.left=Math.random()*100+'%';e.style.animationDuration=13+Math.random()*14+'s';e.style.animationDelay=-Math.random()*25+'s';e.style.fontSize=10+Math.random()*13+'px';document.getElementById('floaties').appendChild(e);}
-</script></body></html>
+const total=6; let current=0; let busy=false;
+const pages=[...document.querySelectorAll('.page')];
+const prev=document.getElementById('prev'), next=document.getElementById('next'), count=document.getElementById('count');
+function show(n,dir){
+ if(busy||n<0||n>total)return;
+ busy=true;
+ const old=pages[current], fresh=pages[n];
+ fresh.hidden=false;
+ fresh.style.zIndex='4';
+ old.style.zIndex='5';
+ old.classList.remove('turning','back');
+ void old.offsetWidth;
+ old.classList.add('turning');
+ if(dir==='back') old.classList.add('back');
+ setTimeout(()=>{
+   old.hidden=true; old.classList.remove('turning','back');
+   fresh.style.zIndex='2'; current=n; update(); busy=false;
+ },720);
+}
+function update(){prev.disabled=current===0;next.disabled=current===total;count.textContent=current===0?'cover · 0/6':`page ${current} · 6`;next.textContent=current===total?'the end ♡':'turn page →';}
+next.addEventListener('click',()=>show(current+1,'forward'));
+prev.addEventListener('click',()=>show(current-1,'back'));
+let startX=0;
+const book=document.getElementById('book');
+book.addEventListener('touchstart',e=>{startX=e.changedTouches[0].clientX},{passive:true});
+book.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-startX;if(Math.abs(dx)>45){if(dx<0)show(current+1,'forward');else show(current-1,'back')}},{passive:true});
+book.addEventListener('click',e=>{if(e.target.closest('button'))return;const r=book.getBoundingClientRect();if(e.clientX>r.left+r.width*.58)show(current+1,'forward');else if(e.clientX<r.left+r.width*.42)show(current-1,'back')});
+const symbols=['✦','♡','✿','✧','·','❀'];
+const holder=document.getElementById('floaties');
+for(let i=0;i<24;i++){const s=document.createElement('span');s.className='floaty';s.textContent=symbols[i%symbols.length];s.style.left=(Math.random()*100)+'%';s.style.fontSize=(12+Math.random()*15)+'px';s.style.animationDuration=(12+Math.random()*16)+'s';s.style.animationDelay=(-Math.random()*25)+'s';holder.appendChild(s)}
+update();
+</script>
+</body>
+</html>
